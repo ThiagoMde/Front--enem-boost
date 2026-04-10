@@ -1,5 +1,6 @@
 import { Target, Fire, CheckCircle, TrendUp, Calculator, BookBookmark, PenNib, ClockCounterClockwise } from '@phosphor-icons/react';
 import { Link } from 'react-router-dom';
+import './Dashboard.css';
 
 export default function Dashboard() {
     return (

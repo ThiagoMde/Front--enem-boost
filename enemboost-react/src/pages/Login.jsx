@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { RocketLaunch, GoogleLogo, Student } from '@phosphor-icons/react';
-import '../index.css';
+import './Login.css';
 
 export default function Login() {
     return (

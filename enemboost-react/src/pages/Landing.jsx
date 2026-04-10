@@ -18,8 +18,8 @@ export default function Landing() {
                         <Link to="/desempenho">Desempenho</Link>
                     </nav>
                     <div className="nav-actions">
-                        <Link to="#" className="btn btn-ghost">Entrar</Link>
-                        <Link to="/praticar" className="btn btn-primary">Login</Link>
+                        <Link to="/login" className="btn btn-ghost">Entrar</Link>
+                        <Link to="/login" className="btn btn-primary">Login</Link>
                     </div>
                 </div>
             </header>
